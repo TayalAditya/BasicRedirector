@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adobe Hackathon 2025 Projects - Aditya Tayal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Adobe Hackathon 2025 Projects</h1>
+            <p class="subtitle">by Aditya Tayal</p>
+        </header>
+
+        <main>
+            <div class="quick-access">
+                <h2>Quick Access</h2>
+                <div class="quick-buttons">
+                    <a href="https://github.com/TayalAditya/Adobe-TKK-Challenge1a" target="_blank" class="btn btn-outline">
+                        <span class="btn-icon">📄</span>
+                        Challenge 1a - PDF Outline Extractor
+                    </a>
+                    <a href="https://github.com/TayalAditya/Adobe-TKK-Challenge1b" target="_blank" class="btn btn-outline">
+                        <span class="btn-icon">🧠</span>
+                        Challenge 1b - Document Intelligence
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h2>Challenge 1a: PDF Outline Extractor</h2>
+                <div class="project-content">
+                    <p class="description">
+                        High-precision PDF outline extractor designed for the Adobe India Hackathon 2025 Challenge 1a. 
+                        Features perfect heading detection accuracy, optimal performance, and comprehensive multilingual support. 
+                        Built by team <strong>The Kamand Krew</strong> (Aditya Tayal, Sharath Subramanya & Md Farhan).
+                    </p>
+                    
+                    <div class="features">
+                        <h3>Key Features:</h3>
+                        <ul>
+                            <li><strong>Perfect Accuracy:</strong> Advanced pattern recognition with multi-layered detection using numbered patterns, keywords, and formatting</li>
+                            <li><strong>Multilingual Excellence:</strong> Japanese (第一章, 第二章), Chinese numbering, Arabic RTL text, and Hindi Devanagari script processing</li>
+                            <li><strong>Performance Optimized:</strong> &lt;10 seconds for 50-page PDFs, typically &lt;2 seconds per file with parallel processing</li>
+                            <li><strong>Memory Efficient:</strong> PyMuPDF ~50MB (well under 200MB limit) with minimal memory footprint</li>
+                            <li><strong>Unicode Mastery:</strong> NFKC normalization and full UTF-8 support for international characters</li>
+                            <li><strong>Docker Ready:</strong> Containerized deployment with platform-specific builds (linux/amd64)</li>
+                        </ul>
+                    </div>
+
+                    <div class="technologies">
+                        <h3>Technologies Used:</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python 98%</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">PyMuPDF</span>
+                            <span class="tech-tag">ThreadPoolExecutor</span>
+                            <span class="tech-tag">Unicode NFKC</span>
+                            <span class="tech-tag">Regex Patterns</span>
+                        </div>
+                    </div>
+
+                    <div class="project-actions">
+                        <a href="https://github.com/TayalAditya/Adobe-TKK-Challenge1a" target="_blank" class="btn btn-primary">
+                            View Project 1a
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h2>Challenge 1b: Persona-Driven Document Intelligence System</h2>
+                <div class="project-content">
+                    <p class="description">
+                        <strong>"Connect What Matters: For the User Who Matters"</strong> - A sophisticated document analysis system that extracts 
+                        and prioritizes the most relevant sections from PDF collections (3-10 documents) based on specific personas and their 
+                        job-to-be-done requirements. Built for Adobe Challenge 1B with semantic search capabilities and intelligent content ranking.
+                    </p>
+                    
+                    <div class="features">
+                        <h3>Key Features:</h3>
+                        <ul>
+                            <li><strong>Semantic Intelligence:</strong> SBERT-based embeddings (&lt;1GB model) for deep content understanding and relevance scoring</li>
+                            <li><strong>Persona-Driven Analysis:</strong> Tailored content extraction based on user roles (Travel Planner, PhD Researcher, Investment Analyst)</li>
+                            <li><strong>Smart Processing:</strong> Advanced PDF parsing with intelligent title extraction and overlapping chunks (1500 chars, 200 overlap)</li>
+                            <li><strong>Document Diversity Algorithm:</strong> Ensures balanced representation across all input documents</li>
+                            <li><strong>CPU-Only Performance:</strong> &lt;60 seconds processing, 30-45 seconds for 7 PDFs, offline capability</li>
+                            <li><strong>Production Ready:</strong> Docker Compose orchestration, comprehensive validation, and structured JSON output</li>
+                        </ul>
+                    </div>
+
+                    <div class="technologies">
+                        <h3>Technologies Used:</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python 97.7%</span>
+                            <span class="tech-tag">Docker Compose</span>
+                            <span class="tech-tag">SBERT (384MB)</span>
+                            <span class="tech-tag">pdfplumber</span>
+                            <span class="tech-tag">NLTK</span>
+                            <span class="tech-tag">Cosine Similarity</span>
+                        </div>
+                    </div>
+
+                    <div class="project-actions">
+                        <a href="https://github.com/TayalAditya/Adobe-TKK-Challenge1b" target="_blank" class="btn btn-primary">
+                            View Project 1b
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="performance-metrics">
+                <h2>Performance Highlights</h2>
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <h3>Challenge 1a</h3>
+                        <div class="metric-item">
+                            <span class="metric-value">&lt;2s</span>
+                            <span class="metric-label">Per PDF Processing</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">~50MB</span>
+                            <span class="metric-label">Memory Footprint</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">4 Languages</span>
+                            <span class="metric-label">Multilingual Support</span>
+                        </div>
+                    </div>
+                    <div class="metric-card">
+                        <h3>Challenge 1b</h3>
+                        <div class="metric-item">
+                            <span class="metric-value">30-45s</span>
+                            <span class="metric-label">7 PDFs Processing</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">384MB</span>
+                            <span class="metric-label">SBERT Model Size</span>
+                        </div>
+                        <div class="metric-item">
+                            <span class="metric-value">CPU-Only</span>
+                            <span class="metric-label">No GPU Required</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Aditya Tayal - Adobe Hackathon 2025 Projects</p>
+        </footer>
+    </div>
+</body>
+</html>
